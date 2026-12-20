@@ -4,25 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "2972d6574996b19b",
+        "id": "c07fd4ab20e3bd42",
         "type": "tabs",
         "children": [
           {
-            "id": "bd87926cbcbb7f2e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "创建链接.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "创建链接"
-            }
-          },
-          {
-            "id": "7a1784e18931b01e",
+            "id": "d5330b70b38420db",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -35,8 +21,7 @@
               "title": "前端"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -98,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
     "id": "a6e5a975a84f90a6",
@@ -190,7 +175,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -203,22 +189,25 @@
       "bases:新建数据库": false
     }
   },
-  "active": "7a1784e18931b01e",
+  "active": "d5330b70b38420db",
   "lastOpenFiles": [
+    "zero-to-tech.html",
+    "zero-to0tech.html",
+    "index.html",
+    "前端.md",
+    "服务器.md",
+    "标签.md",
+    "2026-11-15.md",
     "README.md",
     "ignore.gitignore",
-    "zero-to-tech.html",
     "style.css",
     "script.js",
     "practice/script.js",
     "practice/style.css",
     "practice/style",
-    "标签.md",
-    "前端.md",
     "practice/zero-to-tech.html",
     "practice",
     "商业模式/未命名.md",
-    "未命名.base",
     "三链融合/10.16调研笔记.md",
     "工作小技巧/ppt技巧.md",
     "Pasted image 20261011234102.png",
